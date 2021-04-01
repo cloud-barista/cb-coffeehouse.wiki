@@ -1,8 +1,8 @@
-<ins>This article was written on April 1, 2021</ins>
+Note - This article was written on April 1, 2021. You can freely improve this article whenever you want.
 
-Credentials are unfamiliar for cloud beginners who use cloud management consoles for the first time.
+Credentials are unfamiliar for cloud beginners who use cloud management consoles for the first time :sweat:
 
-I hope this article will be helpful to those who are having trouble creating credentials.
+I hope this article will be helpful to those who are having trouble creating credentials. :sunglasses:
 
 **This article was written based on [poc-farmoni's README](https://github.com/cloud-barista/poc-farmoni), and I would like to express my gratitude to the contributors, <ins>[powerkimhub](https://github.com/powerkimhub), [seokho-son](https://github.com/seokho-son), and [jihoon-seo](https://github.com/jihoon-seo)</ins>.**
 
