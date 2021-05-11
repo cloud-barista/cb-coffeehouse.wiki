@@ -123,3 +123,17 @@ curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip
 unzip awscliv2.zip
 sudo ./aws/install
 ```
+##### `/update-dns-for-mcis-ip.sh` 실행
+```bash
+./update-dns-for-mcis-ip.sh all 1 kimyk01 ../testSet1.env
+```
+
+##### 위에서 출력된 정보를 활용하여 `/update-dns-for-mcis-ip.sh` 재 실행
+```bash
+./update-dns-for-mcis-ip.sh all 1 kimyk01 ../testSet1.env /hostedzone/xxxxxx xxxx.xxxx.xxxx(<-domain)
+```
+
+##### Jitsi 배치
+```bash
+./deploy-jitsi-to-mcis.sh all 1 kimyk01 ../testSet1.env 이메일주소 xxxx.xxxx.xxxx(위 도메인)
+```
