@@ -77,11 +77,32 @@ Reference: [Manage credentials in Azure Automation - Create a new credential ass
 3. Open App registrations
 ![image](https://user-images.githubusercontent.com/7975459/113391202-1fbda380-93ce-11eb-8e57-53cf092b9f09.png)
 
-4. Create a New registration
+4. Create a New registration   
+**NOTE - After creation, save the application (client) ID, Object ID, and Directory (tenant) ID**
 ![image](https://user-images.githubusercontent.com/7975459/113391370-68755c80-93ce-11eb-836b-a1cbca7e0d41.png)
 
-5. Open Certificates & secrets and create a New client secrets
+5. Open Certificates & secrets and create a New client secrets   
+**NOTE - Save client secrets' key and value because you won't be able to see it later**
 ![image](https://user-images.githubusercontent.com/7975459/113392272-d40bf980-93cf-11eb-9054-76537ca18694.png)
+
+6. Expose an API by adding a scope
+![image](https://user-images.githubusercontent.com/7975459/122876686-c469d480-d370-11eb-90ee-165204f54119.png)
+
+7. Open Subscriptions
+**NOTE - Save the subscription ID**
+![image](https://user-images.githubusercontent.com/7975459/122875427-32ad9780-d36f-11eb-91cd-66c967d62768.png)
+
+8. Choose a subscription to allocate the app
+![image](https://user-images.githubusercontent.com/7975459/122875787-aea7df80-d36f-11eb-9258-1195e7937236.png)
+
+9. Add role assignment on Access control (IAM)
+![image](https://user-images.githubusercontent.com/7975459/122876035-fd557980-d36f-11eb-8a46-31d756f7da4a.png)
+
+The following will be needed for API calls.
+- Client ID
+- ClientSecret (Value)
+- Tenant ID
+- Subscription ID
 
 
 # To be described 
