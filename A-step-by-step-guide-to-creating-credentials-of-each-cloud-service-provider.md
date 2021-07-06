@@ -15,7 +15,7 @@ I hope this article will be helpful to those who are having trouble creating cre
 
 ## A step-by-step guide to creating credentials of each cloud service provider
 ### Amazon Web Services (AWS)
-Reference: https://docs.aws.amazon.com/ko_kr/sdk-for-go/v1/developer-guide/setting-up.html
+Reference: [Getting Started with the AWS SDK for Go](https://docs.aws.amazon.com/ko_kr/sdk-for-go/v1/developer-guide/setting-up.html)
 
 1. Sign In to the Console
 
@@ -36,8 +36,10 @@ If the IAM user name doesn't exist, please add it.
 6. To download the key pair, choose Download .csv file. Store the keys
 ![image](https://user-images.githubusercontent.com/7975459/113286963-df0b4f00-9327-11eb-8ccc-0a43690e4fdc.png)
 
+* * *
+
 ### Google Cloud Platform (GCP)
-Reference: https://github.com/danackerson/googleComputeEngine
+Reference: [Launching a Google Compute Instance via the API](https://github.com/danackerson/googleComputeEngine)
 
 1. Sign In to the Console
 
@@ -54,6 +56,7 @@ Reference: https://github.com/danackerson/googleComputeEngine
 5. Open the KEYS tab, choose ADD KEY, and choose to CREATE (The private key is automatically saved to your computer.)
 ![image](https://user-images.githubusercontent.com/7975459/113290653-e97c1780-932c-11eb-81f3-4dbf559f30b3.png)
 
+* * *
 
 ### Microsoft (MS) Azure
 Reference: [Manage credentials in Azure Automation - Create a new credential asset](https://docs.microsoft.com/en-us/azure/automation/shared-resources/credentials?tabs=azure-powershell#create-a-new-credential-asset)
@@ -95,7 +98,7 @@ Reference: [Manage credentials in Azure Automation - Create a new credential ass
 6. Expose an API by adding a scope
 ![image](https://user-images.githubusercontent.com/7975459/122876686-c469d480-d370-11eb-90ee-165204f54119.png)
 
-7. Open Subscriptions
+7. Open Subscriptions   
 **NOTE - Save the subscription ID**
 ![image](https://user-images.githubusercontent.com/7975459/122875427-32ad9780-d36f-11eb-91cd-66c967d62768.png)
 
@@ -111,9 +114,35 @@ The following will be needed for API calls.
 - Tenant ID
 - Subscription ID
 
-
-# To be described 
+* * *
 
 ### Alibaba Cloud
+Reference: [Create an AccessKey pair for a RAM user](https://www.alibabacloud.com/help/doc-detail/116401.htm)
 
-Register the resource owner?
+1. Sign In to the console
+![image](https://user-images.githubusercontent.com/7975459/124533628-a78fcf80-de4d-11eb-9589-3e54ede3bda7.png)
+
+2. Open the [RAM console](https://ram.console.aliyun.com/overview) 
+
+3. Choose Identities > Users and then choose Create User
+![image](https://user-images.githubusercontent.com/7975459/124534424-34875880-de4f-11eb-9239-55e5465eccf2.png)
+
+4. Fill in the form
+![image](https://user-images.githubusercontent.com/7975459/124534777-e45cc600-de4f-11eb-827c-446a2db37edd.png)
+
+5. Click the username of the target RAM user in the User Logon Name/Display Name column
+![image](https://user-images.githubusercontent.com/7975459/124535198-b461f280-de50-11eb-982b-b6f214608495.png)
+
+6. Click Create Access Key and download the Access Key   
+**NOTE - Save client secrets' key and value because you won't be able to see it later**
+![image](https://user-images.githubusercontent.com/7975459/124535542-3a7e3900-de51-11eb-9eb0-782a8b004926.png)
+
+7. Setup permission (if needed)
+![image](https://user-images.githubusercontent.com/7975459/124535855-da3bc700-de51-11eb-9f02-040da88f99c8.png)
+
+The following will be needed for API calls.
+- AccessKeyId
+- AccessKeySecret
+
+
+# Additional contributions are always welcome 😍 
