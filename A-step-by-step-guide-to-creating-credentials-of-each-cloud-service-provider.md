@@ -1,4 +1,4 @@
-Note - This article was written on April 1, 2021. You can freely improve this article whenever you want.
+Note - This article was edited on July 6th, 2021. You can freely improve this article whenever you want.
 
 Credentials are unfamiliar for cloud beginners who use cloud management consoles for the first time :sweat:
 
