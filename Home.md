@@ -36,6 +36,10 @@
 - [About GitHub Container Registry (GHCR)](About-GitHub-Container-Registry)
 - [Getting started with GitHub Container Registry](Getting-started-with-GitHub-Container-Registry)
 
+### GitHub Actions
+- [GitHub Actions: Skip pull request and push workflows with [skip ci]](GitHub-Actions:-Skip-pull-request-and-push-workflows-with-[skip-ci])
+- [The github context output by cases for GitHub Actions workflows](The-github-context-output-by-cases-for-GitHub-Actions-workflows)
+
 ---
 
 ## Golang
