@@ -1,8 +1,33 @@
+I was wondering how the value of the 'github' context changes depending on events, repositories, and branches when running a workflow. :wink:
+
+I think the followings are useful properties:
+- `github` (object type)
+- `github.event` (object type)
+- `github.actor` (string type)
+- `github.event_name` (string type)
+- `github.ref` (string type)
+- `github.head_ref` (string type)
+- `github.base_ref` (string type)
+
+The values for each event are as follows.
+
+| Cases | `github.actor` | `gitbug.event_name` |    `github.ref`   | `github.head_ref` | `github.base_ref` |
+|:-----:|:--------------:|:-------------------:|:-----------------:|:-----------------:|:-----------------:|
+|   1   |   hermitkim1   |         push        |  refs/heads/test  |                   |                   |
+|   2   |   hermitkim1   |     pull_request    | refs/pull/2/merge |        test       |        main       |
+|   3   |   hermitkim1   | pull_request_target |  refs/heads/main  |        test       |        main       |
+|   4   |   hermitkim1   |         push        |  refs/heads/main  |                   |                   |
+
+
 > The `github` context contains information about the workflow run and the event that triggered the run. 
 
 Reference: [`github` context](https://docs.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions#github-context)
 
-Case 1: on `push` to the upstream `feature` branch from the upstream `feature` branch
+A workflow for this test: [show-context.yaml](https://github.com/hermitkim1/test-on-github-actions/blob/main/.github/workflows/show-context.yaml)
+
+### The `github` context output by cases
+
+#### Case 1: on `push` to the upstream `feature` branch from the upstream `feature` branch
 ```
 github: Object
 toJSON(github):
@@ -223,7 +248,7 @@ github.workflow: Show context
 github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
 ```
 
-case 2: on `pull_request` to the upstream `main` branch from the upstream `feature` branch
+#### case 2: on `pull_request` to the upstream `main` branch from the upstream `feature` branch
 ```
 github: Object
 toJSON(github):
@@ -730,7 +755,7 @@ github.workflow: Show context
 github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
 ```
 
-case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch
+#### case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch
 ```
 github: Object
 toJSON(github):
@@ -1237,7 +1262,7 @@ github.workflow: Show context
 github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
 ```
 
-Case 4: on `push` by merging to the upstream `main` branch from the upstream main branch
+#### Case 4: on `push` by merging to the upstream `main` branch from the upstream main branch
 ```
 github: Object
 toJSON(github):
