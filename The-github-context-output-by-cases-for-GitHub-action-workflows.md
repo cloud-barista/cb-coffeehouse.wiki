@@ -1,3 +1,7 @@
+> The `github` context contains information about the workflow run and the event that triggered the run. 
+
+Reference: [`github` context](https://docs.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions#github-context)
+
 I was wondering how the value of the 'github' context changes depending on events, repositories, and branches when running a workflow. :wink:
 
 I think the followings are useful properties:
@@ -18,14 +22,16 @@ The values for each event are as follows.
 |   3   |   hermitkim1   | pull_request_target |  refs/heads/main  |        test       |        main       |
 |   4   |   hermitkim1   |         push        |  refs/heads/main  |                   |                   |
 
+NOTE - Cases:
+- [Case 1: on `push` to the upstream `feature` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-action-workflows#case-1-on-push-to-the-upstream-feature-branch-from-the-upstream-feature-branch)
+- [Case 2: on `pull_request` to the upstream `main` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-action-workflows#case-2-on-pull_request-to-the-upstream-main-branch-from-the-upstream-feature-branch)
+- [Case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-action-workflows#case-3-on-pull_request_target-to-the-upstream-main-branch-from-the-upstream-feature-branch)
+- [Case 4: on `push` by merging to the upstream `main` branch from the upstream `main` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-action-workflows#case-4-on-push-by-merging-to-the-upstream-main-branch-from-the-upstream-main-branch)
 
-> The `github` context contains information about the workflow run and the event that triggered the run. 
-
-Reference: [`github` context](https://docs.github.com/en/actions/reference/context-and-expression-syntax-for-github-actions#github-context)
+### The `github` context output by cases
 
 A workflow for this test: [show-context.yaml](https://github.com/hermitkim1/test-on-github-actions/blob/main/.github/workflows/show-context.yaml)
 
-### The `github` context output by cases
 
 #### Case 1: on `push` to the upstream `feature` branch from the upstream `feature` branch
 ```
@@ -248,7 +254,7 @@ github.workflow: Show context
 github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
 ```
 
-#### case 2: on `pull_request` to the upstream `main` branch from the upstream `feature` branch
+#### Case 2: on `pull_request` to the upstream `main` branch from the upstream `feature` branch
 ```
 github: Object
 toJSON(github):
@@ -755,7 +761,7 @@ github.workflow: Show context
 github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
 ```
 
-#### case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch
+#### Case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch
 ```
 github: Object
 toJSON(github):
@@ -1262,7 +1268,7 @@ github.workflow: Show context
 github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
 ```
 
-#### Case 4: on `push` by merging to the upstream `main` branch from the upstream main branch
+#### Case 4: on `push` by merging to the upstream `main` branch from the upstream `main` branch
 ```
 github: Object
 toJSON(github):
