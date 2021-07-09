@@ -37,7 +37,7 @@
 - [Getting started with GitHub Container Registry](Getting-started-with-GitHub-Container-Registry)
 
 ### GitHub Actions
-- [GitHub Actions\: Skip pull request and push workflows with [skip ci]](GitHub-Actions:-Skip-pull-request-and-push-workflows-with-%5Bskip-ci%5D)
+- [GitHub Actions: Skip pull request and push workflows with [skip ci]](https://github.com/cloud-barista/cb-coffeehouse/wiki/GitHub-Actions:-Skip-pull-request-and-push-workflows-with-%5Bskip-ci%5D)
 - [The github context output by cases for GitHub Actions workflows](The-github-context-output-by-cases-for-GitHub-Actions-workflows)
 
 ---
