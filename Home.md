@@ -53,7 +53,7 @@
 ## Docker
 ### Docker setup
 #### On Linux
-- [Docker 한방 설치 Script](https://github.com/cb-contributhon/cb-coffeehouse/tree/master/scripts/docker-setup)
+- [Docker 한방 설치 Script](https://github.com/cloud-barista/cb-coffeehouse/tree/master/scripts/docker-setup)
 #### On Windows
 - [WSL2 초기 셋업부터 도커로 서버 실행까지](https://www.44bits.io/ko/post/wsl2-install-and-basic-usage)
 
