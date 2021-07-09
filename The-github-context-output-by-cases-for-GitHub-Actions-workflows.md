@@ -28,6 +28,8 @@ NOTE - Cases:
 - [Case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-3-on-pull_request_target-to-the-upstream-main-branch-from-the-upstream-feature-branch)
 - [Case 4: on `push` by merging to the upstream `main` branch from the upstream `main` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-4-on-push-by-merging-to-the-upstream-main-branch-from-the-upstream-main-branch)
 
+Further tests would be needed for the objects types (i.g., `github`, `github.event`) because I could use `github.event.pull_request.author_association`.
+
 ### The `github` context output by cases
 
 A workflow for this test: [show-context.yaml](https://github.com/hermitkim1/test-on-github-actions/blob/main/.github/workflows/show-context.yaml)
