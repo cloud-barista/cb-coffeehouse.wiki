@@ -35,6 +35,7 @@
 - [About GitHub secrets and personal access tokens](About-GitHub-secrets-and-personal-access-tokens)
 - [About GitHub Container Registry (GHCR)](About-GitHub-Container-Registry)
 - [Getting started with GitHub Container Registry](Getting-started-with-GitHub-Container-Registry)
+- [How to resolve “refusing to allow an OAuth App to create or update workflow” on git push](How-to-resolve-“refusing-to-allow-an-OAuth-App-to-create-or-update-workflow”-on-git-push)
 
 ### GitHub Actions
 - [GitHub Actions: Skip pull request and push workflows with [skip ci]](https://github.com/cloud-barista/cb-coffeehouse/wiki/GitHub-Actions:-Skip-pull-request-and-push-workflows-with-%5Bskip-ci%5D)
