@@ -15,18 +15,21 @@ I think the followings are useful properties:
 
 The values for each event are as follows.
 
-| Cases | `github.actor` | `gitbug.event_name` |    `github.ref`   | `github.head_ref` | `github.base_ref` |
+| Cases | `github.actor` | `github.event_name` |    `github.ref`   | `github.head_ref` | `github.base_ref` |
 |:-----:|:--------------:|:-------------------:|:-----------------:|:-----------------:|:-----------------:|
 |   1   |   hermitkim1   |         push        |  refs/heads/test  |                   |                   |
 |   2   |   hermitkim1   |     pull_request    | refs/pull/2/merge |        test       |        main       |
 |   3   |   hermitkim1   | pull_request_target |  refs/heads/main  |        test       |        main       |
 |   4   |   hermitkim1   |         push        |  refs/heads/main  |                   |                   |
+|   5   |   hermitkim1   |        gollum       |  refs/heads/main  |                   |                   |
 
 NOTE 1 - Cases:
 - [Case 1: on `push` to the upstream `feature` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-1-on-push-to-the-upstream-feature-branch-from-the-upstream-feature-branch)
 - [Case 2: on `pull_request` to the upstream `main` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-2-on-pull_request-to-the-upstream-main-branch-from-the-upstream-feature-branch)
 - [Case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-3-on-pull_request_target-to-the-upstream-main-branch-from-the-upstream-feature-branch)
 - [Case 4: on `push` by merging to the upstream `main` branch from the upstream `main` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-4-on-push-by-merging-to-the-upstream-main-branch-from-the-upstream-main-branch)
+- [Case 5: on `push` to the upstream `wiki` of `main` from the upstream `wiki` of `main`](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-5-on-push-to-the-upstream-wiki-of-main-from-the-upstream-wiki-of-main)
+
 
 Further tests would be needed for the objects types (i.g., `github`, `github.event`) because I could use `github.event.pull_request.author_association`.
 
@@ -1512,6 +1515,183 @@ github.repository_owner: hermitkim1
 github.run_id: 1014065652
 github.run_number: 16
 github.sha: 23a87147b3b886879bec442313169850816c3b43
+github.token: ***
+github.workflow: Show context
+github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
+```
+
+#### Case 5: on `push` to the upstream `wiki` of `main` from the upstream `wiki` of `main`
+```
+github: Object
+toJSON(github):
+{
+  "token": "***",
+  "job": "show-context",
+  "ref": "refs/heads/main",
+  "sha": "c74eca96cf0f736d8692eafbb55221e57446e5ee",
+  "repository": "hermitkim1/test-on-github-actions",
+  "repository_owner": "hermitkim1",
+  "repositoryUrl": "git://github.com/hermitkim1/test-on-github-actions.git",
+  "run_id": "1025392058",
+  "run_number": "32",
+  "retention_days": "90",
+  "actor": "hermitkim1",
+  "workflow": "Show context",
+  "head_ref": "",
+  "base_ref": "",
+  "event_name": "gollum",
+  "event": {
+    "pages": [
+      {
+        "action": "edited",
+        "html_url": "https://github.com/hermitkim1/test-on-github-actions/wiki/Home",
+        "page_name": "Home",
+        "sha": "d762bb8a6927774aab738ed24c11e9d77dc63a13",
+        "summary": null,
+        "title": "Home"
+      }
+    ],
+    "repository": {
+      "archive_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/{archive_format}{/ref}",
+      "archived": false,
+      "assignees_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/assignees{/user}",
+      "blobs_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/git/blobs{/sha}",
+      "branches_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/branches{/branch}",
+      "clone_url": "https://github.com/hermitkim1/test-on-github-actions.git",
+      "collaborators_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/collaborators{/collaborator}",
+      "comments_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/comments{/number}",
+      "commits_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/commits{/sha}",
+      "compare_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/compare/{base}...{head}",
+      "contents_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/contents/{+path}",
+      "contributors_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/contributors",
+      "created_at": "2021-07-07T13:41:35Z",
+      "default_branch": "main",
+      "deployments_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/deployments",
+      "description": null,
+      "disabled": false,
+      "downloads_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/downloads",
+      "events_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/events",
+      "fork": false,
+      "forks": 2,
+      "forks_count": 2,
+      "forks_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/forks",
+      "full_name": "hermitkim1/test-on-github-actions",
+      "git_commits_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/git/commits{/sha}",
+      "git_refs_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/git/refs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/git/tags{/sha}",
+      "git_url": "git://github.com/hermitkim1/test-on-github-actions.git",
+      "has_downloads": true,
+      "has_issues": true,
+      "has_pages": false,
+      "has_projects": true,
+      "has_wiki": true,
+      "homepage": null,
+      "hooks_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/hooks",
+      "html_url": "https://github.com/hermitkim1/test-on-github-actions",
+      "id": 383811959,
+      "issue_comment_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/issues/comments{/number}",
+      "issue_events_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/issues/events{/number}",
+      "issues_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/issues{/number}",
+      "keys_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/keys{/key_id}",
+      "labels_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/labels{/name}",
+      "language": null,
+      "languages_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/languages",
+      "license": null,
+      "merges_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/merges",
+      "milestones_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/milestones{/number}",
+      "mirror_url": null,
+      "name": "test-on-github-actions",
+      "node_id": "MDEwOlJlcG9zaXRvcnkzODM4MTE5NTk=",
+      "notifications_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/notifications{?since,all,participating}",
+      "open_issues": 0,
+      "open_issues_count": 0,
+      "owner": {
+        "avatar_url": "https://avatars.githubusercontent.com/u/7975459?v=4",
+        "events_url": "https://api.github.com/users/hermitkim1/events{/privacy}",
+        "followers_url": "https://api.github.com/users/hermitkim1/followers",
+        "following_url": "https://api.github.com/users/hermitkim1/following{/other_user}",
+        "gists_url": "https://api.github.com/users/hermitkim1/gists{/gist_id}",
+        "gravatar_id": "",
+        "html_url": "https://github.com/hermitkim1",
+        "id": 7975459,
+        "login": "hermitkim1",
+        "node_id": "MDQ6VXNlcjc5NzU0NTk=",
+        "organizations_url": "https://api.github.com/users/hermitkim1/orgs",
+        "received_events_url": "https://api.github.com/users/hermitkim1/received_events",
+        "repos_url": "https://api.github.com/users/hermitkim1/repos",
+        "site_admin": false,
+        "starred_url": "https://api.github.com/users/hermitkim1/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/hermitkim1/subscriptions",
+        "type": "User",
+        "url": "https://api.github.com/users/hermitkim1"
+      },
+      "private": false,
+      "pulls_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/pulls{/number}",
+      "pushed_at": "2021-07-13T05:37:32Z",
+      "releases_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/releases{/id}",
+      "size": 94,
+      "ssh_url": "git@github.com:hermitkim1/test-on-github-actions.git",
+      "stargazers_count": 0,
+      "stargazers_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/stargazers",
+      "statuses_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/statuses/{sha}",
+      "subscribers_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/subscribers",
+      "subscription_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/subscription",
+      "svn_url": "https://github.com/hermitkim1/test-on-github-actions",
+      "tags_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/tags",
+      "teams_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/teams",
+      "trees_url": "https://api.github.com/repos/hermitkim1/test-on-github-actions/git/trees{/sha}",
+      "updated_at": "2021-07-13T05:37:35Z",
+      "url": "https://api.github.com/repos/hermitkim1/test-on-github-actions",
+      "watchers": 0,
+      "watchers_count": 0
+    },
+    "sender": {
+      "avatar_url": "https://avatars.githubusercontent.com/u/7975459?v=4",
+      "events_url": "https://api.github.com/users/hermitkim1/events{/privacy}",
+      "followers_url": "https://api.github.com/users/hermitkim1/followers",
+      "following_url": "https://api.github.com/users/hermitkim1/following{/other_user}",
+      "gists_url": "https://api.github.com/users/hermitkim1/gists{/gist_id}",
+      "gravatar_id": "",
+      "html_url": "https://github.com/hermitkim1",
+      "id": 7975459,
+      "login": "hermitkim1",
+      "node_id": "MDQ6VXNlcjc5NzU0NTk=",
+      "organizations_url": "https://api.github.com/users/hermitkim1/orgs",
+      "received_events_url": "https://api.github.com/users/hermitkim1/received_events",
+      "repos_url": "https://api.github.com/users/hermitkim1/repos",
+      "site_admin": false,
+      "starred_url": "https://api.github.com/users/hermitkim1/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/hermitkim1/subscriptions",
+      "type": "User",
+      "url": "https://api.github.com/users/hermitkim1"
+    }
+  },
+  "server_url": "https://github.com",
+  "api_url": "https://api.github.com",
+  "graphql_url": "https://api.github.com/graphql",
+  "workspace": "/home/runner/work/test-on-github-actions/test-on-github-actions",
+  "action": "__run",
+  "event_path": "/home/runner/work/_temp/_github_workflow/event.json",
+  "action_repository": "",
+  "action_ref": "",
+  "path": "/home/runner/work/_temp/_runner_file_commands/add_path_01d82153-d84e-4bb6-9d2f-88ba54d2c955",
+  "env": "/home/runner/work/_temp/_runner_file_commands/set_env_01d82153-d84e-4bb6-9d2f-88ba54d2c955"
+}
+github.action: __run
+github.action_path: 
+github.actor: hermitkim1
+github.base_ref: 
+github.event: Object
+github.event_name: gollum
+github.event_path: /home/runner/work/_temp/_github_workflow/event.json
+github.head_ref: 
+github.job: show-context
+github.ref: refs/heads/main
+github.repository: hermitkim1/test-on-github-actions
+github.repository_owner: hermitkim1
+github.run_id: 1025392058
+github.run_number: 32
+github.sha: c74eca96cf0f736d8692eafbb55221e57446e5ee
 github.token: ***
 github.workflow: Show context
 github.workspace: /home/runner/work/test-on-github-actions/test-on-github-actions
