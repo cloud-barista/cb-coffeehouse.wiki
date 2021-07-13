@@ -22,13 +22,21 @@ The values for each event are as follows.
 |   3   |   hermitkim1   | pull_request_target |  refs/heads/main  |        test       |        main       |
 |   4   |   hermitkim1   |         push        |  refs/heads/main  |                   |                   |
 
-NOTE - Cases:
+NOTE 1 - Cases:
 - [Case 1: on `push` to the upstream `feature` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-1-on-push-to-the-upstream-feature-branch-from-the-upstream-feature-branch)
 - [Case 2: on `pull_request` to the upstream `main` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-2-on-pull_request-to-the-upstream-main-branch-from-the-upstream-feature-branch)
 - [Case 3: on `pull_request_target` to the upstream `main` branch from the upstream `feature` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-3-on-pull_request_target-to-the-upstream-main-branch-from-the-upstream-feature-branch)
 - [Case 4: on `push` by merging to the upstream `main` branch from the upstream `main` branch](https://github.com/cloud-barista/cb-coffeehouse/wiki/The-github-context-output-by-cases-for-GitHub-Actions-workflows#case-4-on-push-by-merging-to-the-upstream-main-branch-from-the-upstream-main-branch)
 
 Further tests would be needed for the objects types (i.g., `github`, `github.event`) because I could use `github.event.pull_request.author_association`.
+
+**NOTE 2 - The workflow awaiting approval: First-time contributors need a maintainer to approve running workflows.**
+
+With the help of <ins>[ppiyakk2](https://github.com/ppiyakk2), [junhyunk](https://github.com/junhyunk), and [jaeyoung0826](https://github.com/jaeyoung0826)</ins> 👍 , I got the result below.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/7975459/125393649-5058a480-e3e3-11eb-966d-384c3a8ea5fd.png" width="65%" height="65%">
+</p>
 
 ### The `github` context output by cases
 
