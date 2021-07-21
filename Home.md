@@ -5,7 +5,7 @@
 중복 작업을 피하기 위해 **선 Issue 등록, 후 내용 정리** 방식으로 진행하시면 좋을 것 같습니다.
 (Issue Title과 Comments, Assignees 지정, Labels 잊지 마세요 😊)
 
----
+--- 
 
 ## Learning about the public cloud
 - [AWS Instance Creation Tip by AWS Go SDK](AWS-Instance-Creation-Tip)
